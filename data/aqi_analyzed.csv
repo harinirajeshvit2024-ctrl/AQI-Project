@@ -1,0 +1,11 @@
+City,AQI,Category,Rank
+Pune,232,Unhealthy,1
+Bangalore,167,Poor,2
+Mumbai,135,Poor,3
+Delhi,134,Poor,4
+Jaipur,124,Poor,5
+Ahmedabad,101,Poor,6
+Lucknow,83,Moderate,7
+Hyderabad,76,Moderate,8
+Kolkata,75,Moderate,9
+Chennai,26,Good,10
